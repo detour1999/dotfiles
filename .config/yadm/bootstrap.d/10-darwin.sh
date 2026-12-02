@@ -137,11 +137,22 @@ else
     echo "Warning: GitHub app installer script not found. Skipping."
 fi
 
-# --- Default shell ---
-preferred_shell="/usr/local/bin/zsh"
-if [[ -f "$preferred_shell" ]] && [[ "$SHELL" != "$preferred_shell" ]]; then
-    echo "Setting up $preferred_shell as default shell..."
-    chsh -s "$preferred_shell"
+# --- Default shell (fish) ---
+if command -v fish &>/dev/null; then
+    FISH_PATH=$(which fish)
+    if [[ "$SHELL" != "$FISH_PATH" ]]; then
+        # Ensure fish is in /etc/shells
+        if ! grep -q "$FISH_PATH" /etc/shells; then
+            echo "Adding fish to /etc/shells..."
+            echo "$FISH_PATH" | sudo tee -a /etc/shells
+        fi
+        echo "Setting fish as default shell..."
+        chsh -s "$FISH_PATH"
+    else
+        echo "fish is already the default shell"
+    fi
+else
+    echo "fish not installed, skipping shell change"
 fi
 
 echo "=== macOS Setup Complete ==="
