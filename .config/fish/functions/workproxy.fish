@@ -1,9 +1,9 @@
 # ABOUTME: Fish function to create SSH tunnels to mini dev server for multiple ports.
-# ABOUTME: Usage: workproxy [--local] PORT [PORT ...] (defaults to tailscale host 2389-mini)
+# ABOUTME: Usage: workproxy [--local] PORT [PORT ...] (defaults to host mini.lab)
 
 function workproxy --description "SSH tunnel multiple ports to mini"
     # Parse --local flag
-    set -l host 2389-mini
+    set -l host mini.lab
     set -l ports
     for arg in $argv
         switch $arg

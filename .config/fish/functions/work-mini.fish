@@ -3,7 +3,7 @@
 
 function work-mini --description "mosh into mini and run utm"
     # Parse --host, --herd and --session flags; remaining positional arg is session
-    set -l host 2389-mini
+    set -l host mini.lab
     set -l session
     set -l positional
     # Remote-side runner: utm unlocks the keychain then starts tmux, uhd starts herdr.
