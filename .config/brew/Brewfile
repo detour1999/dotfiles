@@ -1,10 +1,15 @@
 tap "2389-research/tap"
+tap "homebrew/bundle"
+tap "homebrew/cask-versions"
+tap "homebrew/services"
 tap "kenn-io/tap"
 tap "openclaw/tap"
 tap "steipete/tap"
 tap "supabase/tap"
 tap "xtool-org/tap"
 tap "yakitrak/yakitrak"
+# Simple, modern, secure file encryption
+brew "age"
 # Open-source, cross-platform JavaScript runtime environment
 brew "node"
 # Browser automation CLI for AI agents
@@ -37,18 +42,20 @@ brew "coreutils"
 brew "curl"
 # Library and utilities for processing GIFs
 brew "giflib"
-# Pack, ship and run any application as a lightweight container
-brew "docker"
 # Docker CLI plugin for extended build capabilities with BuildKit
 brew "docker-buildx"
 # Isolated development environments using Docker
 brew "docker-compose"
+# Tools to create, check and label file systems of the FAT family
+brew "dosfstools"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
 # MP3 player for Linux and UNIX
 brew "mpg123"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
+# Firebase command-line tools
+brew "firebase-cli"
 # User-friendly command-line shell for UNIX-like operating systems
 brew "fish"
 # Ogg Bitstream Library
@@ -61,6 +68,8 @@ brew "flex"
 brew "flyctl"
 # Command-line fuzzy finder written in Go
 brew "fzf"
+# Command-line downloader for image-hosting site galleries and collections
+brew "gallery-dl"
 # Interact with Google Gemini AI models from the command-line
 brew "gemini-cli"
 # GitHub command-line tool
@@ -97,8 +106,6 @@ brew "jq"
 brew "leptonica"
 # Secure hashing function
 brew "libb2"
-# C library of Git core methods that is re-entrant and linkable
-brew "libgit2"
 # Vorbis general audio compression codec
 brew "libvorbis"
 # C library for files containing sampled sound
@@ -115,8 +122,6 @@ brew "mas"
 brew "micro"
 # Polyglot runtime manager (asdf rust clone)
 brew "mise"
-# Deep clean and optimize your Mac
-brew "mole"
 # Remote terminal application
 brew "mosh"
 # NCurses Disk Usage
@@ -127,6 +132,8 @@ brew "nextdns"
 brew "nmap"
 # Low-code programming for event-driven applications
 brew "node-red"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node@20"
 # Open-source, cross-platform JavaScript runtime environment
 brew "node@22"
 # Manage multiple Node.js versions
@@ -203,6 +210,8 @@ cask "android-platform-tools"
 cask "anydesk"
 # Chromium based browser
 cask "arc"
+# Tool to flash OS images to SD cards & USB drives
+cask "balenaetcher"
 # Universal chat app powered by Matrix
 cask "beeper"
 # Utility that prevents the system from going to sleep
@@ -211,8 +220,8 @@ cask "caffeine"
 cask "chatgpt"
 # Anthropic's official Claude AI desktop app
 cask "claude"
-# Write, edit, and chat about your code with AI
-cask "cursor"
+# Terminal-based AI coding assistant
+cask "claude-code"
 # Browser for SQLite databases
 cask "db-browser-for-sqlite"
 # Voice and text chat software
@@ -225,6 +234,7 @@ cask "docker-desktop"
 cask "dropbox"
 # Screen colour temperature controller
 cask "flux-app"
+# Consolas with Powerline status line symbols
 cask "font-consolas-for-powerline"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -234,8 +244,12 @@ cask "ghostty"
 cask "github"
 # AI-powered notepad for meetings
 cask "granola"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
 # Companion app for Home Assistant home automation software
 cask "home-assistant"
+# Terminal emulator as alternative to Apple's Terminal app
+cask "iterm2"
 # Noise cancelling application
 cask "krisp"
 # Discover, download, and run local LLMs
@@ -244,6 +258,8 @@ cask "lm-studio"
 cask "logi-options+"
 # Self-hosted controller built using the Flutter framework
 cask "lunasea"
+# Open-source Dropbox client
+cask "maestral"
 # Previewer for Markdown, MultiMarkdown and other text markup languages
 cask "marked-app"
 # Provides updates to various Microsoft products
@@ -264,8 +280,6 @@ cask "notion"
 cask "obsidian"
 # Programmable solid 3D CAD modeller
 cask "openscad"
-# G-code generator for 3D printers
-cask "orcaslicer"
 # Home media player
 cask "plex"
 # Music player focusing on visuals
@@ -276,6 +290,7 @@ cask "pop-app"
 cask "postman"
 # Tool to reverse the direction of scrolling
 cask "scroll-reverser"
+cask "shiftit"
 # Team communication and collaboration software
 cask "slack"
 # Controller for Gen 1 Sonos products
@@ -284,25 +299,23 @@ cask "sonos-s1-controller"
 cask "spotify"
 # Window manager
 cask "tiles"
+# 3D printer and slicing GUI
+cask "ultimaker-cura"
 # Open-source code editor
 cask "visual-studio-code"
 # Native desktop client for WhatsApp
 cask "whatsapp"
-cask "xtool-org/tap/xtool"
 # Multiplayer code editor
 cask "zed"
 # Gecko based web browser
 cask "zen"
 # Video communication and virtual meeting platform
 cask "zoom"
+mas "Camera Graph", id: 6450550518
 mas "ColorSlurp", id: 1287239339
 mas "Drafts", id: 1435957248
 mas "GarageBand", id: 682658836
 mas "iMovie", id: 408981434
-mas "Keynote", id: 409183694
-mas "NextDNS", id: 1464122853
-mas "Numbers", id: 409203825
-mas "Pages", id: 409201541
 mas "Tailscale", id: 1475387142
 mas "TestFlight", id: 899247664
 mas "Windows App", id: 1295203466
@@ -313,23 +326,6 @@ vscode "mechatroner.rainbow-csv"
 vscode "ms-python.debugpy"
 vscode "ms-python.python"
 vscode "ms-python.vscode-pylance"
-vscode "ms-python.vscode-python-envs"
 vscode "ms-vscode-remote.remote-containers"
-go "github.com/mvanhorn/cli-printing-press/v4/cmd/cli-printing-press"
-go "spam2skill"
-cargo "cargo-llvm-cov"
-cargo "cargo-ndk"
-cargo "cargo-watch"
-cargo "jeff"
-cargo "jeff-tui"
-cargo "kindred-adapter"
-cargo "kindred-appservice"
-cargo "kindred-cli"
-cargo "kindred-cred"
-cargo "uniffi-bindgen-cli", source: "https://github.com/mozilla/uniffi-rs?tag=v0.30.0"
-cargo "wasm-pack"
-uv "browser-use"
-uv "pre-commit"
-npm "@electron/asar"
-npm "js-beautify"
-npm "openclaw"
+npm "pierre"
+npm "serve"

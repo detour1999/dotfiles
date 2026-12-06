@@ -1,0 +1,25 @@
+# ABOUTME: Per-machine environment variables, chosen by the machine's yadm class.
+# ABOUTME: Set the class once per machine: `yadm config local.class work|home|dome|garage`.
+#
+# GENERATED FILE — edit ~/.config/fish/conf.d/machine.fish##template, not machine.fish.
+# yadm renders this template on `yadm alt` and after clone, checkout, merge and decrypt.
+#
+# A machine with no class (or an unknown one) renders no variables; bootstrap warns.
+# Agents read these through the environment, so ~/.config/agents/AGENTS.md can name
+# $ARTIFACT_HOST_URL without ever holding a machine-specific value.
+{% if yadm.class == "work" %}
+set -gx MACHINE_EMOJI 💼
+set -gx ARTIFACT_HOST_URL https://artifacts.folk-fujita.ts.net
+{% endif %}
+{% if yadm.class == "home" %}
+set -gx MACHINE_EMOJI 🏠
+set -gx ARTIFACT_HOST_URL https://artifacts.koala-skate.ts.net
+{% endif %}
+{% if yadm.class == "dome" %}
+set -gx MACHINE_EMOJI 🛖
+set -gx ARTIFACT_HOST_URL https://artifacts.koala-skate.ts.net
+{% endif %}
+{% if yadm.class == "garage" %}
+set -gx MACHINE_EMOJI 🚙
+set -gx ARTIFACT_HOST_URL https://artifacts.koala-skate.ts.net
+{% endif %}
