@@ -211,8 +211,6 @@ cask "caffeine"
 cask "chatgpt"
 # Anthropic's official Claude AI desktop app
 cask "claude"
-# Write, edit, and chat about your code with AI
-cask "cursor"
 # Browser for SQLite databases
 cask "db-browser-for-sqlite"
 # Voice and text chat software
@@ -225,6 +223,7 @@ cask "docker-desktop"
 cask "dropbox"
 # Screen colour temperature controller
 cask "flux-app"
+# Consolas with Powerline status line symbols
 cask "font-consolas-for-powerline"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -234,6 +233,8 @@ cask "ghostty"
 cask "github"
 # AI-powered notepad for meetings
 cask "granola"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
 # Companion app for Home Assistant home automation software
 cask "home-assistant"
 # Noise cancelling application
@@ -332,4 +333,3 @@ uv "browser-use"
 uv "pre-commit"
 npm "@electron/asar"
 npm "js-beautify"
-npm "openclaw"
