@@ -68,7 +68,6 @@
     "intent@intent-local": true,
     "hindsight@hindsight-local": true,
     "jam@jam-local": true,
-    "blog-writer@blog-writer-local": true,
     "arbor-taste@arbor-taste-local": true
   },
   "extraKnownMarketplaces": {
@@ -88,12 +87,6 @@
       "source": {
         "source": "directory",
         "path": "/Users/dylanr/work/2389/skills-dev/jam"
-      }
-    },
-    "blog-writer-local": {
-      "source": {
-        "source": "directory",
-        "path": "/Users/dylanr/work/2389/skills-dev/blog-writer/.worktrees/editor-front"
       }
     },
     "arbor-taste-local": {
@@ -120,6 +113,5 @@
   },
   "feedbackSurveyState": {
     "lastShownTime": 1753982508427
-  },
-  "model": "fable"
+  }
 }
