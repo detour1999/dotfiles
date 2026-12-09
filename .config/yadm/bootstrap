@@ -83,6 +83,22 @@ if git config --global url.git@github.com:.insteadOf &>/dev/null; then
     fi
 fi
 
+# Machine class drives per-machine env vars (~/.config/fish/conf.d/machine.fish##template).
+# Warn rather than prompt — bootstrap stays non-interactive.
+YADM_CLASS="$(yadm config local.class)"
+case "$YADM_CLASS" in
+    work|home|dome|garage)
+        echo "Machine class: $YADM_CLASS"
+        yadm alt
+        ;;
+    *)
+        echo ""
+        echo "WARNING: yadm class is '${YADM_CLASS:-unset}' — MACHINE_EMOJI and ARTIFACT_HOST_URL will be empty."
+        echo "Set it with: yadm config local.class work|home|dome|garage; and yadm alt"
+        echo ""
+        ;;
+esac
+
 # ==============================================================================
 # STEP 1: OS packages
 # ==============================================================================

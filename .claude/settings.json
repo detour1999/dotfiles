@@ -6,7 +6,6 @@
       "Skill(2389:terminal-title)"
     ]
   },
-  "model": "fable",
   "hooks": {
     "PreToolUse": [
       {

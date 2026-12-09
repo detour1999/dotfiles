@@ -11,6 +11,7 @@ Cross-platform dotfiles managed with [yadm](https://yadm.io/). Supports macOS, A
 eval "$(/opt/homebrew/bin/brew shellenv)"
 brew install yadm
 yadm clone https://github.com/detour1999/dotfiles.git
+yadm config local.class home   # work | home | dome | garage
 yadm decrypt
 yadm bootstrap
 ```
@@ -20,6 +21,7 @@ yadm bootstrap
 ```bash
 sudo pacman -S yadm
 yadm clone https://github.com/detour1999/dotfiles.git
+yadm config local.class home   # work | home | dome | garage
 yadm decrypt
 yadm bootstrap
 ```
@@ -29,6 +31,7 @@ yadm bootstrap
 ```bash
 sudo apt update && sudo apt install -y yadm
 yadm clone https://github.com/detour1999/dotfiles.git
+yadm config local.class home   # work | home | dome | garage
 yadm decrypt
 yadm bootstrap
 ```
