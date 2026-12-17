@@ -93,6 +93,9 @@ in any other agent they rest on you following them.
 - Bind dev servers to `0.0.0.0` so other devices on the network can reach them.
 - Quote and escape paths.
 - I keep hands on dev servers and deploys. Don't start or deploy one without asking.
+- Self-hosted artifacts (pages and files I'll open on the tailnet) go to
+  `$ARTIFACT_HOST_URL`, which yadm sets per machine. Read it from the environment; if
+  it's empty, say so rather than guessing a host.
 
 ## Intent
 

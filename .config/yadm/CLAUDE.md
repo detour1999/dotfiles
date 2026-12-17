@@ -18,6 +18,7 @@ sudo pacman -S yadm
 
 # Then (both platforms):
 yadm clone https://github.com/detour1999/dotfiles.git
+yadm config local.class home   # work | home | dome | garage — picks per-machine env vars
 yadm decrypt           # enter GPG passphrase — unlocks SSH keys
 yadm bootstrap         # installs everything, idempotent, safe to re-run
 ```
@@ -103,6 +104,19 @@ All shell configs use runtime OS detection (`uname` / `test -d /opt/homebrew`) r
 ## Git SSH rewrite
 
 `.gitconfig##template` sets `url.git@github.com:.insteadOf=https://github.com/` which rewrites all GitHub HTTPS to SSH. This is great once keys are set up but causes a chicken-and-egg problem on fresh machines. Bootstrap handles this by temporarily unsetting the rewrite if SSH isn't working.
+
+## Per-machine environment variables
+
+`~/.config/fish/conf.d/machine.fish##template` sets env vars by yadm class (`yadm config local.class`):
+
+| Class | `MACHINE_EMOJI` | `ARTIFACT_HOST_URL` |
+|-------|-----------------|---------------------|
+| work | 💼 | https://artifacts.folk-fujita.ts.net |
+| home | 🏠 | https://artifacts.koala-skate.ts.net |
+| dome | 🛖 | https://artifacts.koala-skate.ts.net |
+| garage | 🚙 | https://artifacts.koala-skate.ts.net |
+
+Add a variable by editing the template, then `yadm alt`. Bootstrap warns when the class is unset or unknown. `~/.config/agents/AGENTS.md` refers to `$ARTIFACT_HOST_URL` by name only, so it never holds a machine-specific value.
 
 ## Encrypted files
 
